@@ -53,7 +53,7 @@ cleanInput = () => {
 
 showInitMessage = () => {
     changeText('h1', 'Secret Number Game!');
-    changeText('p', 'Pick a number between 1 and 10');
+    changeText('p', 'Pick a number between 1 and 100');
 }
 
 restartGame = () => {
